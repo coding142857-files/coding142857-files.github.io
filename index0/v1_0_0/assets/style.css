@@ -19,6 +19,11 @@ html {
     }
 }
 
+font {
+    background: #00000000;
+}
+
+
 .hidden {
     display: none;
 }
