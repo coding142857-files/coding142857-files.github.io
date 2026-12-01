@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高一刷題系統 (開發中)</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body class="full">
+    <div id="login" class="full">
+        <div class="colBox center">
+            <div class="t1">歡迎使用</div>
+            <div class="t2">請輸入使用者姓名</div>
+            <div class="outBox"><input type="text" id="userName" onkeydown="event.key==='Enter' && signup();"></div>
+            <div class="outBox"><button onclick="signup();">送出</button></div>
+            <div class="t2">或</div>
+            <div class="outBox"><button onclick="guest();">訪客模式</button></div>
+        </div>
+    </div>
+    <div id="main" class="full">
+        main window
+    </div>
+    <div id="tool" class="full">
+        <button onclick="window.localStorage.clear();" style="right:0;bottom:0;position:fixed;z-index:10;">clear</button>
+        <button onclick="window.localStorage.userName='coding142857';" style="right:0;bottom:50px;position:fixed;z-index:10;">login</button>
+        <button onclick="window.localStorage.light='lightMode';" style="right:0;bottom:100px;position:fixed;z-index:10;">light</button>
+        <button onclick="window.localStorage.light='darkMode';" style="right:0;bottom:150px;position:fixed;z-index:10;">dark</button>
+    </div>
+</body>
+<script src="assets/setup.js" defer></script>
+<script src="assets/login.js" defer></script>
+
+</html>
