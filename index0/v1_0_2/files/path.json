@@ -1,0 +1,46 @@
+{
+    "type": "path",
+    "title": "index",
+    "index": [
+        {
+            "type": "path",
+            "title": "學測翻譯",
+            "index": [
+                {
+                    "type": "path",
+                    "title": "Unit 1",
+                    "index": [
+                        {
+                            "type": "file",
+                            "title": "單字測驗 - 中翻英",
+                            "url": "00_00_00.json"
+                        },
+                        {
+                            "type": "file",
+                            "title": "單字測驗 - 句型填空",
+                            "url": "00_00_01.json"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "path",
+            "title": "成功閱讀",
+            "count": 0,
+            "index": []
+        },
+        {
+            "type": "path",
+            "title": "核心單字",
+            "count": 0,
+            "index": []
+        },
+        {
+            "type": "path",
+            "title": "雜誌",
+            "count": 0,
+            "index": []
+        }
+    ]
+}
