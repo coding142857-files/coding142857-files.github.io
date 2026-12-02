@@ -23,7 +23,7 @@ const
     detheme = (t) => (t === 'lightMode' ? 'darkMode' : 'lightMode'),
 
     reload = () => _win_.location.reload(),
-    setName = (n) => (($n('#name').innerHTML = (n.slice(0, 6) + (n.length < 6 ? '' : '...'))) && $dec($n('#users'), 'hidden'), n),
+    setName = (n) => (n && ($n('#name').innerHTML = (n.slice(0, 6) + (n.length < 6 ? '' : '...'))) && $dec($n('#users'), 'hidden'), n),
     init = () => (setName(_win_.USER_NAME = _info_.userName) && ($de($n('#login')), $dec($n('#main'), 'hidden'), $dec($n('#home'), 'hidden'), $dec($n('#logout'), 'hidden'), _info_.userName)),
 
     login = () => ((_info_.userName === 'guest' && (_info_.userName = '')), init() || initSignup()),
